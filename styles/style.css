@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --cor-primaria: black;
+    --cor-secundaria: white;
+    --cor-terciaria: #22d4fd;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    box-sizing: border-box;
+    background: black;
+    color: white;
+}
+
+.cabecalho {
+    padding: 2% 0% 0% 15%;
+}
+
+.cabecalhomenu {
+    display: flex;
+    gap: 80px;
+}
+
+.cabecalhomenulink {
+    font-size: 1, 5rem;
+    color: #22d4fd;
+    font-weight: 600;
+    font-family: "Montserrat", sans-serif;
+    text-decoration: none;
+}
+
+.apresentacao {
+    display: flex;
+    align-items: normal;
+    justify-content: space-between;
+    padding: 3% 15%;
+    gap: 82px;
+
+}
+
+.tituloazul {
+    color: #22d4fd;
+}
+
+.textos {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+}
+
+.titulo {
+    font-size: 2.25rem;
+    font-family: "Krona One", sans-serif;
+
+}
+
+.texto {
+    font-size: 1.5rem;
+    font-family: "Montserrat", sans-serif;
+
+}
+
+.links {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+
+}
+
+.subtitulo {
+    font-family: "Krona One", sans-serif;
+    font-weight: 400;
+    font-size: 1.5rem;
+}
+
+.link {
+    display: flex;
+    transition: 0.3s ease-in-out;
+    justify-content: center;
+    gap: 16px;
+    width: 50%;
+    font-size: 1.5rem;
+    text-align: center;
+    border-radius: 8px;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    padding: 21.5px 0;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid #22D4fd
+}
+
+.link:hover {
+    background: #272727;
+    padding: 4%;
+    transition-duration: 0.3s;
+}
+
+
+.apresentacaoimagem {
+    width: 50%;
+}
+
+.rodape {
+    text-align: center;
+    padding: 24px;
+    font-family: "Montserrat", sans-serif;
+    background: #22D4fd;
+    font-weight: bold;
+    color: black;
+}
+
+@media (max-width: 1200px) {
+    .cabecalho {
+        padding: 10%;
+    }
+
+    .cabecalhomenu {
+        justify-content: center;
+    }
+
+    .apresentacao {
+        flex-direction: column-reverse;
+    }
+
+    .textos {
+        width: auto;
+    }
+
+    .apresentacaoimagem {
+        width: auto;
+    }
+}
